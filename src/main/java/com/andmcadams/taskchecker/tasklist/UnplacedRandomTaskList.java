@@ -194,6 +194,8 @@ public class UnplacedRandomTaskList extends TaskList
 		addTask("Claimed the rewards from Pete Kayer's Gear switching tutorial", VarbitID.PVPTUT_GEAR_SWITCH_REWARDS_CLAIMED);
 		// Claimed the rewards from Pete Kayer's Combo eating tutorial
 		addTask("Claimed the rewards from Pete Kayer's Combo eating tutorial", VarbitID.PVPTUT_COMBO_EATING_REWARDS_CLAIMED);
+		// Claimed the rewards from Pete Kayer's Vengeance tutorial
+		addTask("Claimed the rewards from Pete Kayer's Vengeance tutorial", VarbitID.PVPTUT_VENGEANCE_REWARDS_CLAIMED);
 		// Claimed all 25 Pete's Vouchers from Pete Kayer's challenges
 		addGeTask(true, "Claimed all 25 Pete's Vouchers from Pete Kayer's challenges", VarbitID.PVPTUT_PETE_VOUCHERS_CLAIMED, 25);
 		// Unlocked the ability to claim the Ancient fabric
@@ -226,6 +228,40 @@ public class UnplacedRandomTaskList extends TaskList
 		this.add(rag3Lamps);
 		// Used a new leaf lamp
 		addTask("Used the combat lamp from Dishop Dennis", VarbitID.ANL_REWARD_LAMP_USED);
+
+		// quest week 4 tasks
+		addEqTask(true,"Used both lamps from Brundt the Chieftain", VarbitID.GRAVEYARD_REWARD_LAMPS, 2);
+		addTask("Found the gold ring on the skeleton in the Graveyard", VarbitID.GRAVEYARD_FOUND_GOLD_RING);
+		Task graveyardRopes = new Task.TaskBuilder()
+			.name("Claimed all 4 graveyard ropes")
+			.switchVar(true, VarbitID.GRAVEYARD_CLAIMED_ROPE_RIGGING)
+			.switchVar(true, VarbitID.GRAVEYARD_CLAIMED_ROPE_2)
+			.switchVar(true, VarbitID.GRAVEYARD_CLAIMED_ROPE_3)
+			.switchVar(true, VarbitID.GRAVEYARD_CLAIMED_ROPE_4)
+			.build();
+		this.add(graveyardRopes);
+		addEqTask(true, "Spoke to olaf and volf after the quest", VarbitID.GRAVEYARD_VOLF_TREASURE, 2);
+		addTask("Looted the chest with rubies and a soggy note on the Graveyard", VarbitID.GRAVEYARD_TREASURE_CHEST_RUBY);
+		addTask("Looted the sapphire chest on the Graveyard", VarbitID.GRAVEYARD_TREASURE_CHEST_SAPPHIRE);
+		// 16974 last edible tuna 2
+		Task tunaChests = new Task.TaskBuilder()
+			.name("Looted both crates of tuna")
+			.switchVar(true, VarbitID.GRAVEYARD_SUPPLY_CRATE_SWORDFISH)
+			.switchVar(true, VarbitID.GRAVEYARD_SUPPLY_CRATE_TUNA)
+			.build();
+		this.add(tunaChests);
+		addTask("Opened the shortcut on the Graveyard", VarbitID.GRAVEYARD_SHORTCUT_UNLOCKED);
+
+		Task graceful = new Task.TaskBuilder()
+			.name("Unlocked the ability to buy the graceful outfit with coins")
+			.switchVar(true, VarbitID.ROOFTOP_GRACEFUL_HOOD_UNLOCKED)
+			.switchVar(true, VarbitID.ROOFTOP_GRACEFUL_CAPE_UNLOCKED)
+			.switchVar(true, VarbitID.ROOFTOP_GRACEFUL_TOP_UNLOCKED)
+			.switchVar(true, VarbitID.ROOFTOP_GRACEFUL_LEGS_UNLOCKED)
+			.switchVar(true, VarbitID.ROOFTOP_GRACEFUL_GLOVES_UNLOCKED)
+			.switchVar(true, VarbitID.ROOFTOP_GRACEFUL_BOOTS_UNLOCKED)
+			.build();
+		this.add(graceful);
 	}
 }
 
