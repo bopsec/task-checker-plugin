@@ -240,7 +240,7 @@ public class UnplacedRandomTaskList extends TaskList
 			.switchVar(true, VarbitID.GRAVEYARD_CLAIMED_ROPE_4)
 			.build();
 		this.add(graveyardRopes);
-		addEqTask(true, "Spoke to olaf and volf after the quest", VarbitID.GRAVEYARD_VOLF_TREASURE, 2);
+		addEqTask(true, "Traded in some treasure with Volf", VarbitID.GRAVEYARD_VOLF_TREASURE, 3);
 		addTask("Looted the chest with rubies and a soggy note on the Graveyard", VarbitID.GRAVEYARD_TREASURE_CHEST_RUBY);
 		addTask("Looted the sapphire chest on the Graveyard", VarbitID.GRAVEYARD_TREASURE_CHEST_SAPPHIRE);
 		// 16974 last edible tuna 2
